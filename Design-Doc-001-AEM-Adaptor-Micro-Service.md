@@ -10,58 +10,61 @@ The purpose of this document is to discover efficiencies using AEM (Adobe Experi
 
 ## Context
 
-A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
-Within DTS multiple applications are using AEM for its headless CMS. Each application is required to build and maintain logic for querying data from AEM. While DTS makes a good effort to standardise our solutions we run into issues of maintaining similar code and 
+Within DTS (Digital Transformation Services) multiple applications are using AEM for its headless CMS. Each application is required to build and maintain logic for querying data from AEM. While DTS makes a good effort to standardise our solutions we run into issues of maintaining similar code and 
 
 ## Goals and Non-Goals 
 
 ### Goals 
 
-* describe the desired user impacts of the solution and what you want it to achieve from different user perspectives
-* describe how you will measure success
+* AEM requests cached increasing response times from one second to ~30ms
+* AEM responses mapped to better JSON formatting
+* GraphQL logic decoupled from front end applications by implementing within the service
+* Consistent constants dictionary available for DTS applications
+* Fragment paths updated in single application
 
 ### Non-Goals 
 
-* describe what this solution is not trying to achieve and what will not be fixed or implemented by this solution 
-
+* The solution is not to replace AEM
+* To enforce this service on applications using AEM as it is optional
 
 ## Milestones 
 
 What are the high level checkpoints and when do we want to achieve them 
 
-`Start Date: [ some date ]`
+`Start Date: September 14th 2022`
 
 ```
-Milestone 1 - [ goal ] [date]
+Milestone 1 - Ability to respond with a mapped Service Canada Labs home fragment - September 14th 2022 (Image of first MVP below)
 Milestone 2 - [ goal ] [date]
 .
 .
 .
 ```
 
-`End Date: [ some date ]`
+Milestone 1 image
+![image](https://user-images.githubusercontent.com/69208837/189138260-e88353ef-c55f-448c-b8bd-7f3117cee802.png)
+
+`End Date: TBD`
 
 ## Existing Solution 
 
-If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
+The existing solution is split up amongst DTS front end applications displaying AEM content. Each application is maintaining their own GraphQL Client and handling the data as needed.
 
 ## Proposed Solution 
 
-Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
+The proposed solution is to build AEM Adaptor Micro Service that will handle common functionality between applications. The application is an API enabling it to be tech agnostic suiting the needs of multiple applications. The logic is described in the image below along with a few preliminary endpoints. New endpoints can be added and should maintained by the applications using them.
+![image](https://user-images.githubusercontent.com/69208837/189135871-d505ddaa-7097-4d98-9a83-28c675328688.png)
 
 ## Testability, Monitoring and Alerting 
 
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
+The solution will have automated unit and e2e testing within the GitHub repository on pull request. In production TeamCity will ensure the application is running and deployed.
 
 ## Additional Impacts
  
-examples:
-* Will this require an increase resources ( Devs, DevOps ect )
-* Any security implications ? 
-* Does this need to be communicated in any way to effected stakeholders ? 
-
+* None as of writing this document
 
 ## Open Questions 
 
-Any open questions that can't be currently addressed
-
+* What API framework will be used?
+* What GraphQL Client will be used?
+* What strategy will be taken to cache the content?
