@@ -1,4 +1,4 @@
-# AEM Adaptor Micro Service ![draft status](https://img.shields.io/badge/Status-Draft-red)
+# AEM Adaptor Micro Service ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
 
 Authors: Thomas Dacey
 
