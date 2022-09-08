@@ -1,20 +1,17 @@
-# AEM Adaptor Micro Service
+# AEM Adaptor Micro Service ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
-status of design doc:
-![draft status](https://img.shields.io/badge/Status-Draft-red)
+Authors: Thomas Dacey
 
-Authors: [Names of who Authored this Design Doc]
-
-Reviewers: [Name of who reviewed this Design Doc and when]
+Reviewers: TBD...
 
 ## Overview  
 
-High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
-
+The purpose of this document is to discover efficiencies using AEM (Adobe Experience Manager) as a CMS (Content Management System). The concept is to design a micro service as an adaptor for teams using AEM. The service is designed to be tech agnostic, increase AEM performance, map JSON response formatting, assist in fragment versioning and decouple AEM logic.
 
 ## Context
 
 A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
+Within DTS multiple applications are using AEM for its headless CMS. Each application is required to build and maintain logic for querying data from AEM. While DTS makes a good effort to standardise our solutions we run into issues of maintaining similar code and 
 
 ## Goals and Non-Goals 
 
