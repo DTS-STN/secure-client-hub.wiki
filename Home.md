@@ -13,4 +13,4 @@ We've broken our CI/CD strategy into 3 key components.
  - [Release](./release-strategy)
 
 The combined view looks like the following image.
-![DC - Dashboard and eservices - CI_CD Strategy - v1](https://user-images.githubusercontent.com/22419216/187986414-d2dc5785-232f-46d5-a3ec-ccfb539b8df6.jpg)
+![DC - Dashboard and eservices - CI_CD Strategy - v1.1](https://user-images.githubusercontent.com/22419216/193902204-0d0d7685-5f0f-4007-8e7c-eb8c9e2ebff4.png)
