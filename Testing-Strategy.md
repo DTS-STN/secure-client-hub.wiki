@@ -11,7 +11,7 @@ This strategy is based of the [Branching Strategy](./Branching-Strategy), so it'
 | SAST | LGTM | 3rd party tool, Looks good to me |
 | SAST | CodeQL | Customised pre-built GitHub action |
 | DAST | ZAP | |
-| Smoke | Cypress | Executed in TeamCity as part of deploy |
+| Smoke | Cypress | Executed on merge to main |
 | Dependency Check | snyk | 3rd party tool |
 | Dependency Check | Dependabot | GitHub built in |
 | A11y | Jest axe | Limited automated checks |
