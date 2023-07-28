@@ -12,7 +12,6 @@ This covers the _*Feature_ and _*HotFix_ branches.
 The Dev Environment will be a static environment, deployed in the development cluster.
 It will be auto updated with any changes to the _dev_ branch.
 
-https://sc-digital-centre-dev.bdm-dev.dts-stn.com/
 
 ### Staging
 
@@ -23,8 +22,6 @@ It will be auto updated with any changes to the _main_ branch.
 Tags should be added to the _main_ branch to represent a production ready release candidate.
 
 This environment will also be used to run some additional tests like Manual A11y Audits.
-
-https://sc-digital-centre-staging.bdm-dev.dts-stn.com/
 
 ### Performance
 
